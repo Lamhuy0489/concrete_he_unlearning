@@ -1,0 +1,81 @@
+===== bcc 5 seed
+phan tan, ban ro                               RMSE 7.697 MAE 5.504 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+tap trung                                      RMSE 7.697 MAE 5.504 hieu CI [-0.  0.] | lech tham so tuong doi med 1.3e-13 max 8.4e-13 | lech du doan max: med 2.7e-12 max 1.3e-11 MPa
+CKKS                                           RMSE 7.697 MAE 5.504 hieu CI [-0.  0.] | lech tham so tuong doi med 1.1e-08 max 3.8e-08 | lech du doan max: med 1.5e-07 max 9.3e-07 MPa
+CKKS+mask                                      RMSE 7.697 MAE 5.504 hieu CI [-0.  0.] | lech tham so tuong doi med 6.8e-07 max 1.9e-05 | lech du doan max: med 1.2e-05 max 2.8e-04 MPa
+CKKS+mask+noise                                RMSE 7.710 MAE 5.515 hieu CI [-0.    0.03] | lech tham so tuong doi med 2.0e-01 max 4.9e-01 | lech du doan max: med 3.3e+00 max 1.3e+01 MPa
+1 nguon|go bo, CKKS+mask                       RMSE 7.698 MAE 5.504 hieu CI [-0.  0.] | lech tham so tuong doi med 6.7e-07 max 3.1e-06 | lech du doan max: med 1.2e-05 max 6.2e-05 MPa
+1 nguon|go bo, CKKS+mask+noise                 RMSE 7.706 MAE 5.512 hieu CI [-0.01  0.03] | lech tham so tuong doi med 2.1e-01 max 4.5e-01 | lech du doan max: med 2.5e+00 max 6.2e+00 MPa
+1 nguon|huan luyen lai                         RMSE 7.698 MAE 5.504 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+1 nguon|huan luyen lai, chon lai tham so       RMSE 7.791 MAE 5.542 hieu CI [-0.03  0.26] | lech tham so tuong doi med 0.0e+00 max 4.6e-01 | lech du doan max: med 0.0e+00 max 1.6e+01 MPa
+10% lon nhat|go bo, CKKS+mask                  RMSE 7.806 MAE 5.584 hieu CI [-0.  0.] | lech tham so tuong doi med 6.2e-07 max 3.8e-06 | lech du doan max: med 1.1e-05 max 8.4e-05 MPa
+10% lon nhat|go bo, CKKS+mask+noise            RMSE 7.829 MAE 5.601 hieu CI [-0.01  0.05] | lech tham so tuong doi med 2.5e-01 max 6.9e-01 | lech du doan max: med 4.6e+00 max 1.1e+01 MPa
+10% lon nhat|huan luyen lai                    RMSE 7.806 MAE 5.584 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+10% lon nhat|huan luyen lai, chon lai tham so  RMSE 7.982 MAE 5.639 hieu CI [-0.01  0.44] | lech tham so tuong doi med 4.7e-01 max 1.4e+00 | lech du doan max: med 1.2e+01 max 6.3e+01 MPa
+K 193 p 99 ct 4 | gui 1294 KB/nguon, he che 1294 KB | thong ke 0.6 ms, ma hoa 25.1 ms/nguon, cong tong 120 ms, che 1.19 s, giai 0.009 s, chon tham so (ban ro) 1 s, cond R med 304 max 606
+   1 nguon tru 0.64 ms/nguon | tinh lai thong ke ban ro 0.12 s | doi tham so khi chon lai 9/25 fold | so nguon go 1 con 192
+   10% lon nhat tru 0.66 ms/nguon | tinh lai thong ke ban ro 0.11 s | doi tham so khi chon lai 23/25 fold | so nguon go 19 con 174
+thuc 5
+  ban chot                 tat ca RMSE 7.71 lech -0.13 [0. 0.] | 28d RMSE 8.34 lech -0.28 [0. 0.] | 28d do<30 RMSE 7.36 lech +3.30 [0. 0.]
+  khong noise              tat ca RMSE 7.70 lech -0.14 [-0.03  0.  ] | 28d RMSE 8.33 lech -0.30 [-0.03  0.02] | 28d do<30 RMSE 7.34 lech +3.29 [-0.06  0.04]
+  noise tu 20% cong khai   tat ca RMSE 7.71 lech -0.13 [-0.01  0.  ] | 28d RMSE 8.33 lech -0.29 [-0.01  0.01] | 28d do<30 RMSE 7.34 lech +3.28 [-0.04  0.01]
+  ban chot, bu log s2/2    tat ca RMSE 7.84 lech +0.46 [0.02 0.25] | 28d RMSE 8.43 lech +0.32 [-0.   0.2] | 28d do<30 RMSE 7.55 lech +3.62 [0.13 0.25]
+  hieu chinh <=28 ngay     tat ca RMSE 8.00 lech -0.13 [0.11 0.5 ] | 28d RMSE 8.34 lech -0.27 [-0.06  0.07] | 28d do<30 RMSE 7.42 lech +3.35 [0.   0.15]
+  Abrams <=28 ngay         tat ca RMSE 23.74 lech +7.92 [11.47 19.83] | 28d RMSE 11.93 lech -0.24 [2.79 4.36] | 28d do<30 RMSE 12.21 lech +5.54 [3.9  6.36]
+  Abrams                   tat ca RMSE 11.86 lech -0.21 [3.33 4.96] | 28d RMSE 11.99 lech -2.50 [2.78 4.43] | 28d do<30 RMSE 11.14 lech +4.34 [2.48 4.89]
+  XGB tho + hieu ung phong GP + BLUP     seed [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] RMSE 8.52 vs 7.71 CI [0.48 1.15]
+  GP gop du lieu tho (moc tran)          seed [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] RMSE 7.63 vs 7.71 CI [-0.41  0.25]
+===== plants 5 seed
+phan tan, ban ro                               RMSE 5.573 MAE 4.057 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+tap trung                                      RMSE 5.573 MAE 4.057 hieu CI [-0.  0.] | lech tham so tuong doi med 9.8e-13 max 3.2e-12 | lech du doan max: med 2.4e-12 max 7.4e-12 MPa
+CKKS                                           RMSE 5.573 MAE 4.057 hieu CI [-0.  0.] | lech tham so tuong doi med 6.7e-08 max 1.0e-07 | lech du doan max: med 1.3e-07 max 1.0e-06 MPa
+CKKS+mask                                      RMSE 5.573 MAE 4.057 hieu CI [0. 0.] | lech tham so tuong doi med 4.8e-06 max 2.0e-05 | lech du doan max: med 1.8e-05 max 9.8e-05 MPa
+CKKS+mask+noise                                RMSE 5.666 MAE 4.145 hieu CI [0.01 0.18] | lech tham so tuong doi med 1.0e+00 max 2.3e+00 | lech du doan max: med 2.6e+00 max 1.1e+01 MPa
+1 nguon|go bo, CKKS+mask                       RMSE 5.577 MAE 4.057 hieu CI [-0.  0.] | lech tham so tuong doi med 5.5e-06 max 2.6e-05 | lech du doan max: med 1.5e-05 max 1.4e-04 MPa
+1 nguon|go bo, CKKS+mask+noise                 RMSE 5.511 MAE 4.015 hieu CI [-0.16  0.03] | lech tham so tuong doi med 1.0e+00 max 2.0e+00 | lech du doan max: med 1.8e+00 max 1.6e+01 MPa
+1 nguon|huan luyen lai                         RMSE 5.577 MAE 4.057 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+1 nguon|huan luyen lai, chon lai tham so       RMSE 5.548 MAE 4.036 hieu CI [-0.08  0.02] | lech tham so tuong doi med 3.4e-02 max 2.1e-01 | lech du doan max: med 2.4e-01 max 8.9e+00 MPa
+10% lon nhat|go bo, CKKS+mask                  RMSE 5.503 MAE 3.957 hieu CI [0. 0.] | lech tham so tuong doi med 3.8e-06 max 1.4e-05 | lech du doan max: med 1.6e-05 max 1.1e-04 MPa
+10% lon nhat|go bo, CKKS+mask+noise            RMSE 5.500 MAE 3.945 hieu CI [-0.07  0.06] | lech tham so tuong doi med 1.1e+00 max 2.5e+00 | lech du doan max: med 3.3e+00 max 9.4e+00 MPa
+10% lon nhat|huan luyen lai                    RMSE 5.503 MAE 3.957 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+10% lon nhat|huan luyen lai, chon lai tham so  RMSE 5.297 MAE 3.789 hieu CI [-0.33 -0.07] | lech tham so tuong doi med 1.1e-01 max 3.7e-01 | lech du doan max: med 1.8e+00 max 7.1e+00 MPa
+K 123 p 45 ct 1 | gui 323 KB/nguon, he che 324 KB | thong ke 0.3 ms, ma hoa 6.4 ms/nguon, cong tong 25 ms, che 0.31 s, giai 0.001 s, chon tham so (ban ro) 0 s, cond R med 109 max 267
+   1 nguon tru 0.15 ms/nguon | tinh lai thong ke ban ro 0.02 s | doi tham so khi chon lai 13/25 fold | so nguon go 1 con 122
+   10% lon nhat tru 0.12 ms/nguon | tinh lai thong ke ban ro 0.03 s | doi tham so khi chon lai 19/25 fold | so nguon go 12 con 111
+thuc 5
+  ban chot                 tat ca RMSE 5.67 lech -0.62 [0. 0.] | 28d RMSE 5.85 lech -0.79 [0. 0.] | 28d do<30 RMSE 3.22 lech +2.32 [nan nan]
+  khong noise              tat ca RMSE 5.57 lech -0.61 [-0.18 -0.01] | 28d RMSE 5.74 lech -0.75 [-0.2  -0.02] | 28d do<30 RMSE 3.35 lech +2.54 [nan nan]
+  noise tu 20% cong khai   tat ca RMSE 5.64 lech -0.63 [-0.05  0.  ] | 28d RMSE 5.84 lech -0.81 [-0.03  0.01] | 28d do<30 RMSE 3.22 lech +2.32 [nan nan]
+  ban chot, bu log s2/2    tat ca RMSE 5.68 lech -0.49 [-0.03  0.06] | 28d RMSE 5.86 lech -0.64 [-0.03  0.05] | 28d do<30 RMSE 3.27 lech +2.39 [nan nan]
+  hieu chinh <=28 ngay     tat ca RMSE 5.67 lech -0.62 [0. 0.] | 28d RMSE 5.85 lech -0.79 [0. 0.] | 28d do<30 RMSE 3.22 lech +2.32 [nan nan]
+  Abrams <=28 ngay         tat ca RMSE 5.47 lech -0.13 [-0.61  0.15] | 28d RMSE 5.42 lech +0.71 [-0.85  0.01] | 28d do<30 RMSE 2.75 lech +1.64 [nan nan]
+  Abrams                   tat ca RMSE 5.47 lech -0.13 [-0.61  0.15] | 28d RMSE 5.42 lech +0.71 [-0.85  0.01] | 28d do<30 RMSE 2.75 lech +1.64 [nan nan]
+  XGB tho + hieu ung phong GP + BLUP     seed [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] RMSE 7.02 vs 5.67 CI [0.79 2.26]
+  GP gop du lieu tho (moc tran)          seed [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] RMSE 5.35 vs 5.67 CI [-0.62  0.07]
+===== unsw 5 seed
+phan tan, ban ro                               RMSE 6.779 MAE 4.819 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+tap trung                                      RMSE 6.779 MAE 4.819 hieu CI [-0.  0.] | lech tham so tuong doi med 1.7e-13 max 5.4e-13 | lech du doan max: med 1.8e-12 max 1.5e-11 MPa
+CKKS                                           RMSE 6.779 MAE 4.819 hieu CI [-0.  0.] | lech tham so tuong doi med 4.6e-09 max 3.3e-08 | lech du doan max: med 6.1e-08 max 5.8e-07 MPa
+CKKS+mask                                      RMSE 6.779 MAE 4.819 hieu CI [-0.  0.] | lech tham so tuong doi med 2.0e-07 max 1.1e-06 | lech du doan max: med 3.0e-06 max 3.6e-05 MPa
+CKKS+mask+noise                                RMSE 6.861 MAE 4.889 hieu CI [0.01 0.16] | lech tham so tuong doi med 4.0e-01 max 9.6e-01 | lech du doan max: med 4.9e+00 max 5.1e+01 MPa
+1 nguon|go bo, CKKS+mask                       RMSE 6.780 MAE 4.820 hieu CI [-0.  0.] | lech tham so tuong doi med 3.9e-07 max 4.8e-06 | lech du doan max: med 6.7e-06 max 7.0e-05 MPa
+1 nguon|go bo, CKKS+mask+noise                 RMSE 6.759 MAE 4.843 hieu CI [-0.12  0.07] | lech tham so tuong doi med 3.5e-01 max 8.6e-01 | lech du doan max: med 5.7e+00 max 1.6e+01 MPa
+1 nguon|huan luyen lai                         RMSE 6.780 MAE 4.820 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+1 nguon|huan luyen lai, chon lai tham so       RMSE 6.778 MAE 4.841 hieu CI [-0.08  0.08] | lech tham so tuong doi med 1.2e-01 max 3.6e-01 | lech du doan max: med 2.6e+00 max 1.2e+01 MPa
+10% lon nhat|go bo, CKKS+mask                  RMSE 6.789 MAE 4.872 hieu CI [-0.  0.] | lech tham so tuong doi med 3.7e-07 max 3.1e-06 | lech du doan max: med 5.2e-06 max 3.0e-05 MPa
+10% lon nhat|go bo, CKKS+mask+noise            RMSE 6.832 MAE 4.933 hieu CI [-0.07  0.19] | lech tham so tuong doi med 3.7e-01 max 1.0e+00 | lech du doan max: med 5.2e+00 max 1.8e+01 MPa
+10% lon nhat|huan luyen lai                    RMSE 6.789 MAE 4.872 hieu CI [0. 0.] | lech tham so tuong doi med 0.0e+00 max 0.0e+00 | lech du doan max: med 0.0e+00 max 0.0e+00 MPa
+10% lon nhat|huan luyen lai, chon lai tham so  RMSE 6.792 MAE 4.908 hieu CI [-0.09  0.1 ] | lech tham so tuong doi med 1.1e-01 max 4.0e-01 | lech du doan max: med 3.9e+00 max 2.8e+01 MPa
+K 85 p 26 ct 1 | gui 323 KB/nguon, he che 324 KB | thong ke 0.3 ms, ma hoa 7.5 ms/nguon, cong tong 14 ms, che 0.61 s, giai 0.001 s, chon tham so (ban ro) 0 s, cond R med 59 max 151
+   1 nguon tru 0.15 ms/nguon | tinh lai thong ke ban ro 0.03 s | doi tham so khi chon lai 13/25 fold | so nguon go 1 con 84
+   10% lon nhat tru 0.13 ms/nguon | tinh lai thong ke ban ro 0.03 s | doi tham so khi chon lai 17/25 fold | so nguon go 8 con 77
+thuc 5
+  ban chot                 tat ca RMSE 6.86 lech -0.06 [0. 0.] | 28d RMSE 6.86 lech -0.06 [0. 0.] | 28d do<30 RMSE 6.62 lech +3.11 [0. 0.]
+  khong noise              tat ca RMSE 6.78 lech -0.11 [-0.16 -0.01] | 28d RMSE 6.78 lech -0.11 [-0.16 -0.01] | 28d do<30 RMSE 6.56 lech +3.04 [-0.26  0.04]
+  noise tu 20% cong khai   tat ca RMSE 6.84 lech -0.09 [-0.05  0.01] | 28d RMSE 6.84 lech -0.09 [-0.05  0.01] | 28d do<30 RMSE 6.64 lech +3.11 [-0.02  0.04]
+  ban chot, bu log s2/2    tat ca RMSE 6.86 lech +0.15 [-0.05  0.04] | 28d RMSE 6.86 lech +0.15 [-0.05  0.04] | 28d do<30 RMSE 6.74 lech +3.24 [0.04 0.28]
+  hieu chinh <=28 ngay     tat ca RMSE 6.86 lech -0.06 [0. 0.] | 28d RMSE 6.86 lech -0.06 [0. 0.] | 28d do<30 RMSE 6.62 lech +3.11 [0. 0.]
+  Abrams <=28 ngay         tat ca RMSE 8.89 lech -0.02 [0.91 3.27] | 28d RMSE 8.89 lech -0.02 [0.91 3.27] | 28d do<30 RMSE 8.69 lech +3.70 [0.24 4.84]
+  Abrams                   tat ca RMSE 8.89 lech -0.02 [0.91 3.27] | 28d RMSE 8.89 lech -0.02 [0.91 3.27] | 28d do<30 RMSE 8.69 lech +3.70 [0.24 4.84]
+  XGB tho + hieu ung phong GP + BLUP     seed [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] RMSE 6.90 vs 6.86 CI [-0.51  0.56]
+  GP gop du lieu tho (moc tran)          seed [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] RMSE 6.38 vs 6.86 CI [-0.92 -0.01]

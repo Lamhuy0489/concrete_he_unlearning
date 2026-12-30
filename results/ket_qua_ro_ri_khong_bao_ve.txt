@@ -1,0 +1,3 @@
+bcc khong bao ve | R2 N/CKD 0.97 | CKD 0.98 | cuong do 0.55
+plants khong bao ve | R2 N/CKD 1.00 | CKD 1.00 | cuong do 1.00
+unsw khong bao ve | R2 N/CKD 0.99 | CKD 1.00 | cuong do 0.99

@@ -1,0 +1,1 @@
+bcc seed 2 fold 0 | HE chon ((0.03, 0.1, 0.5, 0.01, 0.5), 3.0) | ban ro chon ((0.03, 0.1, 0.5, 0.01, 0.5), 3.0) | 60 lan cong bo, chenh max 2.1e-04 MPa, 55 s

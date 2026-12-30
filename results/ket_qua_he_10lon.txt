@@ -1,0 +1,6 @@
+BCC, CKKS that, 5 seed, chenh max 8.8e-05 MPa
+sach|-|truoc                     k=3 7.71
+bia so|10% lon nhat|truoc        k=3 8.27
+bia so|10% lon nhat|xoa          k=3 7.84
+chep ket qua|10% lon nhat|truoc  k=3 8.15
+chep ket qua|10% lon nhat|xoa    k=3 7.84

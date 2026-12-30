@@ -1,0 +1,17 @@
+bcc    goc  k=3 moi    seed 5 nguon 107 RMSE 7.71 MAE 5.52 MAPE 15% R2 0.90 lech -0.13 trung vi RMSE/nguon 6.14, trong 5MPa 59% 10MPa 84%
+bcc    goc  k=3 abrams seed 5 nguon 107 RMSE 11.86 MAE 8.76 MAPE 27% R2 0.75 lech -0.21 trung vi RMSE/nguon 8.72, trong 5MPa 40% 10MPa 67% | hon moi [+3.32..+4.94], moi thang o 78% nguon
+bcc    cum  k=3 moi    seed 5 nguon 107 RMSE 7.69 MAE 5.48 MAPE 15% R2 0.90 lech -0.10 trung vi RMSE/nguon 6.19, trong 5MPa 60% 10MPa 84%
+bcc    cum  k=3 abrams seed 5 nguon 107 RMSE 11.86 MAE 8.76 MAPE 27% R2 0.75 lech -0.21 trung vi RMSE/nguon 8.72, trong 5MPa 40% 10MPa 67% | hon moi [+3.35..+4.97], moi thang o 79% nguon
+bcc    cum  k=3 xgb    seed 5 nguon 107 RMSE 8.61 MAE 6.32 MAPE 18% R2 0.87 lech +0.21 trung vi RMSE/nguon 7.10, trong 5MPa 53% 10MPa 80% | hon moi [+0.55..+1.27], moi thang o 70% nguon
+bcc    rong k=3 moi    seed 5 nguon 107 RMSE 7.76 MAE 5.55 MAPE 15% R2 0.89 lech -0.17 trung vi RMSE/nguon 6.03, trong 5MPa 59% 10MPa 84%
+bcc    rong k=3 abrams seed 5 nguon 107 RMSE 11.86 MAE 8.76 MAPE 27% R2 0.75 lech -0.21 trung vi RMSE/nguon 8.72, trong 5MPa 40% 10MPa 67% | hon moi [+3.29..+4.89], moi thang o 79% nguon
+plants goc  k=2 moi    seed 5 nguon 28 RMSE 5.67 MAE 4.15 MAPE 8% R2 0.89 lech -0.62 trung vi RMSE/nguon 4.56, trong 5MPa 70% 10MPa 90%
+plants goc  k=2 abrams seed 5 nguon 28 RMSE 5.47 MAE 3.93 MAPE 8% R2 0.90 lech -0.13 trung vi RMSE/nguon 4.52, trong 5MPa 72% 10MPa 92% | hon moi [-0.63..+0.16], moi thang o 57% nguon
+plants cum  k=2 moi    seed 4 nguon 28 RMSE 5.52 MAE 3.95 MAPE 8% R2 0.90 lech -0.28 trung vi RMSE/nguon 4.10, trong 5MPa 73% 10MPa 91%
+plants cum  k=2 abrams seed 4 nguon 28 RMSE 5.55 MAE 3.99 MAPE 8% R2 0.90 lech +0.07 trung vi RMSE/nguon 4.61, trong 5MPa 72% 10MPa 92% | hon moi [-0.30..+0.37], moi thang o 57% nguon
+plants cum  k=2 xgb    seed 4 nguon 28 RMSE 10.17 MAE 6.89 MAPE 13% R2 0.65 lech +1.29 trung vi RMSE/nguon 5.91, trong 5MPa 52% 10MPa 78% | hon moi [+1.64..+7.61], moi thang o 86% nguon
+unsw   goc  k=3 moi    seed 5 nguon 59 RMSE 6.86 MAE 4.89 MAPE 12% R2 0.82 lech -0.06 trung vi RMSE/nguon 4.70, trong 5MPa 64% 10MPa 88%
+unsw   goc  k=3 abrams seed 5 nguon 59 RMSE 8.89 MAE 6.14 MAPE 16% R2 0.70 lech -0.02 trung vi RMSE/nguon 5.43, trong 5MPa 58% 10MPa 82% | hon moi [+0.90..+3.33], moi thang o 69% nguon
+unsw   cum  k=3 moi    seed 5 nguon 59 RMSE 6.82 MAE 4.85 MAPE 12% R2 0.82 lech -0.11 trung vi RMSE/nguon 4.72, trong 5MPa 64% 10MPa 87%
+unsw   cum  k=3 abrams seed 5 nguon 59 RMSE 8.89 MAE 6.14 MAPE 16% R2 0.70 lech -0.02 trung vi RMSE/nguon 5.43, trong 5MPa 58% 10MPa 82% | hon moi [+0.88..+3.46], moi thang o 69% nguon
+unsw   cum  k=3 xgb    seed 5 nguon 59 RMSE 6.70 MAE 4.86 MAPE 12% R2 0.83 lech -0.18 trung vi RMSE/nguon 5.19, trong 5MPa 65% 10MPa 88% | hon moi [-0.68..+0.56], moi thang o 58% nguon

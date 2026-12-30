@@ -1,0 +1,7 @@
+plants chon (0.03, 0.01, 0.5, 0.01, 0.5) 1.0
+plants GLS tan cong, nhieu c=0.5 | R2 (N/CKD, CKD, phu gia, cuong do): 0.15 0.27 0.24 0.24 || 20% nguon anh huong nhat: 0.40 0.49 0.20 0.25
+plants GLS tan cong, nhieu c=1.0 | R2 (N/CKD, CKD, phu gia, cuong do): 0.00 0.04 0.07 0.14 || 20% nguon anh huong nhat: 0.15 0.17 -0.07 0.20
+plants GLS tan cong, nhieu c=4.0 | R2 (N/CKD, CKD, phu gia, cuong do): -0.01 0.01 -0.03 0.01 || 20% nguon anh huong nhat: -0.00 0.03 -0.23 0.01
+plants GLS tan cong, nhieu c=8.0 | R2 (N/CKD, CKD, phu gia, cuong do): -0.03 -0.02 -0.03 -0.00 || 20% nguon anh huong nhat: -0.01 0.01 -0.23 0.00
+LOCV plants chon (0.03, 0.01, 0.5, 0.01, 0.5) 1.0
+plants GLS tan cong, nhieu c=2.0 | R2 (N/CKD, CKD, phu gia, cuong do): -0.03 -0.00 -0.00 0.05 || 20% nguon anh huong nhat: 0.02 0.05 -0.17 0.11

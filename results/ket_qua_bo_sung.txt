@@ -1,0 +1,88 @@
+===== bcc | so lan lap 5
+De xuat                                    5 lan RMSE 7.71 MAE 5.52 | m=1 9.28 m=2 8.23 m=3 7.71 m=5 7.02 
+Khong hieu chinh (chi xu huong chung)      5 lan RMSE 12.61 MAE 9.70 | m=1 12.61 m=2 12.61 m=3 12.61 m=5 12.61 [+3.47, +6.56] p=1.9e-15 thang 92/107 nguon
+Chi hieu chinh do lech (bo GP)             5 lan RMSE 8.77 MAE 6.51 | m=1 9.88 m=2 9.09 m=3 8.77 m=5 8.47 [+0.65, +1.52] p=1.4e-08 thang 76/107 nguon
+Khong xet hieu ung phong khi huan luyen    5 lan RMSE 7.94 MAE 5.69 | m=1 9.54 m=2 8.45 m=3 7.94 m=5 7.20 [+0.03, +0.43] p=4.1e-02 thang 68/107 nguon
+Khong chia se: cong thuc cong khai + GP    5 lan RMSE 9.93 MAE 7.01 | m=1 14.11 m=2 10.91 m=3 9.93 m=5 8.14 [+1.55, +2.83] p=1.4e-09 thang 82/107 nguon
+Cong thuc tai cho                          5 lan RMSE 11.86 MAE 8.76 | m=1 14.14 m=2 12.43 m=3 11.86 m=5 11.29 [+3.32, +4.94] p=1.4e-11 thang 83/107 nguon
+RF                                         5 lan RMSE 8.99 MAE 6.62 | m=1 10.62 m=2 9.58 m=3 8.99 m=5 8.23 [+0.88, +1.66] p=2.6e-09 thang 79/107 nguon
+CatBoost                                   5 lan RMSE 8.64 MAE 6.30 | m=1 10.35 m=2 9.28 m=3 8.64 m=5 7.89 [+0.61, +1.22] p=5.3e-06 thang 76/107 nguon
+MLP                                        5 lan RMSE 10.10 MAE 7.00 | m=1 12.06 m=2 10.78 m=3 10.10 m=5 8.82 [+1.53, +3.25] p=2.5e-14 thang 93/107 nguon
+    {'MLP chon (0.001, 60)': 21, 'CatBoost chon (4, 500, 0.05)': 16, 'RF chon (3, 0.4)': 13, 'RF chon (1, 0.4)': 11, 'CatBoost chon (6, 500, 0.05)': 9, 'MLP chon (0.003, 60)': 3, 'RF chon (1, 0.8)': 1, 'MLP chon (0.003, 150)': 1}
+   khoang 80%: bao phu 80.3%, be rong TB 21.7 MPa, duoi can duoi 10.5%, bao phu trung vi theo nguon 88%
+   khoang 90%: bao phu 86.9%, be rong TB 28.1 MPa, duoi can duoi 7.1%, bao phu trung vi theo nguon 95%
+   khoang 95%: bao phu 90.4%, be rong TB 33.8 MPa, duoi can duoi 5.3%, bao phu trung vi theo nguon 98%
+   so phong 5 lan (hieu = cong thuc tai cho - phuong an)
+     5     RMSE 10.56 MAE 7.51 [+0.38, +2.27] p=1.3e-01 thang 62/107 nguon
+     10    RMSE 9.94 MAE 7.11 [+1.11, +2.73] p=1.1e-02 thang 65/107 nguon
+     20    RMSE 9.23 MAE 6.60 [+1.95, +3.32] p=6.3e-05 thang 71/107 nguon
+     40    RMSE 8.68 MAE 6.09 [+2.25, +3.97] p=5.5e-08 thang 78/107 nguon
+     80    RMSE 8.06 MAE 5.70 [+2.97, +4.61] p=4.9e-10 thang 82/107 nguon
+     160   RMSE 7.74 MAE 5.51 [+3.34, +4.87] p=3.0e-11 thang 85/107 nguon
+     999   RMSE 7.71 MAE 5.52 [+3.32, +4.94] p=1.4e-11 thang 83/107 nguon
+   noise c 5 lan
+     0.0   RMSE 7.70 MAE 5.50 
+     0.5   RMSE 7.70 MAE 5.50 [-0.00, +0.01] p=3.5e-01 thang 50/107 nguon
+     1.0   RMSE 7.70 MAE 5.51 [-0.00, +0.01] p=5.2e-01 thang 50/107 nguon
+     2.0   RMSE 7.71 MAE 5.52 [-0.00, +0.03] p=9.0e-01 thang 52/107 nguon
+     4.0   RMSE 7.75 MAE 5.54 [+0.01, +0.09] p=3.3e-01 thang 55/107 nguon
+     8.0   RMSE 7.89 MAE 5.65 [+0.10, +0.30] p=2.4e-04 thang 66/107 nguon
+     16.0  RMSE 8.46 MAE 6.01 [+0.48, +1.12] p=3.1e-10 thang 82/107 nguon
+===== plants | so lan lap 5
+De xuat                                    5 lan RMSE 5.67 MAE 4.15 | m=1 6.72 m=2 5.67 
+Khong hieu chinh (chi xu huong chung)      5 lan RMSE 11.59 MAE 8.10 | m=1 11.59 m=2 11.59 [+1.97, +9.67] p=2.4e-04 thang 21/28 nguon
+Chi hieu chinh do lech (bo GP)             5 lan RMSE 5.83 MAE 4.22 | m=1 7.06 m=2 5.83 [-0.35, +0.68] p=2.3e-01 thang 18/28 nguon
+Khong xet hieu ung phong khi huan luyen    5 lan RMSE 5.51 MAE 4.02 | m=1 6.47 m=2 5.51 [-0.39, +0.16] p=8.8e-01 thang 16/28 nguon
+Khong chia se: cong thuc cong khai + GP    5 lan RMSE 6.18 MAE 4.65 | m=1 7.15 m=2 6.18 [+0.21, +0.84] p=9.3e-05 thang 22/28 nguon
+Cong thuc tai cho                          5 lan RMSE 5.47 MAE 3.93 | m=1 6.66 m=2 5.47 [-0.63, +0.16] p=9.6e-01 thang 16/28 nguon
+RF                                         5 lan RMSE 7.39 MAE 5.61 | m=1 8.85 m=2 7.39 [+1.06, +2.26] p=3.2e-05 thang 22/28 nguon
+CatBoost                                   5 lan RMSE 7.53 MAE 5.65 | m=1 8.96 m=2 7.53 [+1.03, +3.21] p=3.2e-07 thang 25/28 nguon
+MLP                                        5 lan RMSE 5.64 MAE 4.10 | m=1 6.66 m=2 5.64 [-0.22, +0.21] p=6.3e-01 thang 14/28 nguon
+    {'RF chon (3, 0.4)': 22, 'CatBoost chon (4, 500, 0.05)': 20, 'MLP chon (0.003, 150)': 10, 'MLP chon (0.003, 60)': 7, 'MLP chon (0.001, 60)': 5, 'CatBoost chon (8, 500, 0.05)': 4, 'MLP chon (0.001, 150)': 3, 'RF chon (3, 0.8)': 2, 'CatBoost chon (6, 500, 0.05)': 1, 'RF chon (1, 0.4)': 1}
+   khoang 80%: bao phu 85.3%, be rong TB 16.1 MPa, duoi can duoi 6.0%, bao phu trung vi theo nguon 93%
+   khoang 90%: bao phu 93.0%, be rong TB 20.8 MPa, duoi can duoi 2.7%, bao phu trung vi theo nguon 100%
+   khoang 95%: bao phu 95.6%, be rong TB 24.8 MPa, duoi can duoi 1.8%, bao phu trung vi theo nguon 100%
+   so phong 5 lan (hieu = cong thuc tai cho - phuong an)
+     5     RMSE 7.65 MAE 5.52 [-3.08, -1.06] p=6.5e-03 thang 8/28 nguon
+     10    RMSE 6.95 MAE 4.99 [-2.10, -0.54] p=3.0e-02 thang 9/28 nguon
+     20    RMSE 6.50 MAE 4.57 [-1.67, -0.10] p=2.0e-01 thang 12/28 nguon
+     40    RMSE 6.14 MAE 4.41 [-1.36, +0.04] p=4.8e-01 thang 13/28 nguon
+     80    RMSE 5.64 MAE 4.07 [-0.51, +0.13] p=4.1e-01 thang 18/28 nguon
+     999   RMSE 5.67 MAE 4.15 [-0.63, +0.16] p=9.6e-01 thang 16/28 nguon
+   noise c 5 lan
+     0.0   RMSE 5.57 MAE 4.06 
+     0.5   RMSE 5.59 MAE 4.07 [+0.00, +0.03] p=1.1e-01 thang 17/28 nguon
+     1.0   RMSE 5.60 MAE 4.09 [+0.00, +0.06] p=9.9e-02 thang 17/28 nguon
+     2.0   RMSE 5.67 MAE 4.15 [+0.01, +0.18] p=6.0e-02 thang 17/28 nguon
+     4.0   RMSE 5.88 MAE 4.30 [+0.05, +0.59] p=2.2e-02 thang 18/28 nguon
+     8.0   RMSE 6.65 MAE 4.76 [+0.16, +2.03] p=1.2e-03 thang 20/28 nguon
+     16.0  RMSE 9.45 MAE 5.95 [+0.54, +6.86] p=1.8e-05 thang 22/28 nguon
+===== unsw | so lan lap 5
+De xuat                                    5 lan RMSE 6.86 MAE 4.89 | m=1 8.83 m=2 7.52 m=3 6.86 
+Khong hieu chinh (chi xu huong chung)      5 lan RMSE 12.03 MAE 9.47 | m=1 12.03 m=2 12.03 m=3 12.03 [+3.37, +6.97] p=8.0e-10 thang 53/59 nguon
+Chi hieu chinh do lech (bo GP)             5 lan RMSE 7.43 MAE 5.46 | m=1 9.00 m=2 7.96 m=3 7.43 [+0.35, +0.78] p=2.4e-06 thang 47/59 nguon
+Khong xet hieu ung phong khi huan luyen    5 lan RMSE 6.84 MAE 4.92 | m=1 8.72 m=2 7.54 m=3 6.84 [-0.40, +0.43] p=2.5e-01 thang 35/59 nguon
+Khong chia se: cong thuc cong khai + GP    5 lan RMSE 8.34 MAE 5.71 | m=1 11.50 m=2 9.19 m=3 8.34 [+0.46, +2.64] p=1.9e-04 thang 41/59 nguon
+Cong thuc tai cho                          5 lan RMSE 8.89 MAE 6.14 | m=1 11.48 m=2 9.49 m=3 8.89 [+0.90, +3.33] p=4.2e-05 thang 41/59 nguon
+RF                                         5 lan RMSE 7.12 MAE 5.02 | m=1 8.90 m=2 7.87 m=3 7.12 [-0.42, +0.89] p=4.4e-02 thang 41/59 nguon
+CatBoost                                   5 lan RMSE 7.04 MAE 5.05 | m=1 8.64 m=2 7.73 m=3 7.04 [-0.30, +0.71] p=2.6e-02 thang 38/59 nguon
+MLP                                        5 lan RMSE 7.93 MAE 5.67 | m=1 10.32 m=2 8.59 m=3 7.93 [+0.47, +1.73] p=1.1e-04 thang 40/59 nguon
+    {'MLP chon (0.001, 60)': 12, 'RF chon (1, 0.4)': 10, 'CatBoost chon (4, 500, 0.05)': 9, 'CatBoost chon (8, 500, 0.05)': 6, 'RF chon (3, 0.4)': 6, 'RF chon (1, 0.8)': 6, 'CatBoost chon (6, 500, 0.05)': 5, 'MLP chon (0.003, 150)': 5, 'CatBoost chon (6, 1000, 0.05)': 5, 'MLP chon (0.003, 60)': 4, 'MLP chon (0.001, 150)': 4, 'RF chon (3, 0.8)': 3}
+   khoang 80%: bao phu 80.9%, be rong TB 16.6 MPa, duoi can duoi 10.0%, bao phu trung vi theo nguon 90%
+   khoang 90%: bao phu 88.1%, be rong TB 21.4 MPa, duoi can duoi 6.2%, bao phu trung vi theo nguon 98%
+   khoang 95%: bao phu 91.5%, be rong TB 25.7 MPa, duoi can duoi 4.4%, bao phu trung vi theo nguon 100%
+   so phong 5 lan (hieu = cong thuc tai cho - phuong an)
+     5     RMSE 8.28 MAE 5.75 [-0.99, +2.20] p=4.9e-03 thang 37/59 nguon
+     10    RMSE 8.13 MAE 5.74 [-0.59, +2.22] p=1.8e-02 thang 36/59 nguon
+     20    RMSE 7.66 MAE 5.40 [-0.16, +2.66] p=1.1e-03 thang 36/59 nguon
+     40    RMSE 7.42 MAE 5.32 [+0.19, +2.90] p=1.5e-04 thang 42/59 nguon
+     80    RMSE 6.90 MAE 4.94 [+0.83, +3.32] p=4.2e-05 thang 41/59 nguon
+     999   RMSE 6.86 MAE 4.89 [+0.90, +3.33] p=4.2e-05 thang 41/59 nguon
+   noise c 5 lan
+     0.0   RMSE 6.78 MAE 4.82 
+     0.5   RMSE 6.79 MAE 4.82 [-0.01, +0.03] p=3.4e-03 thang 42/59 nguon
+     1.0   RMSE 6.80 MAE 4.84 [-0.01, +0.06] p=6.1e-04 thang 43/59 nguon
+     2.0   RMSE 6.86 MAE 4.89 [+0.00, +0.17] p=2.8e-05 thang 46/59 nguon
+     4.0   RMSE 7.09 MAE 5.07 [+0.14, +0.52] p=2.2e-07 thang 48/59 nguon
+     8.0   RMSE 7.99 MAE 5.70 [+0.75, +1.75] p=2.8e-10 thang 54/59 nguon
+     16.0  RMSE 11.22 MAE 7.57 [+3.09, +5.98] p=2.8e-11 thang 57/59 nguon

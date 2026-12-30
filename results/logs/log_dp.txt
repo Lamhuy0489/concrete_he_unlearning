@@ -1,0 +1,3 @@
+bcc mu trung vi 2.84, 95% 9.94, max 22.69 | epsilon (delta=1e-3): trung vi 12.2, 95% 79.2, max 326.6
+plants mu trung vi 1.40, 95% 6.64, max 14.79 | epsilon (delta=1e-3): trung vi 4.8, 95% 41.8, max 154.3
+unsw mu trung vi 1.64, 95% 4.09, max 10.69 | epsilon (delta=1e-3): trung vi 5.9, 95% 20.3, max 89.3

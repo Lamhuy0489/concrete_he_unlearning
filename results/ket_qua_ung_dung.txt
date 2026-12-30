@@ -1,0 +1,21 @@
+== bcc cap phoi 28 ngay danh gia (5 lan): 7511 nguon 99
+  T=30 dat that 84% | phan loai sai: moi 7.6 abrams 12.5 hieu CI [2.23 7.75] | trong nhom doan DAT, thuc te khong dat: moi 4.6 abrams 6.4 CI [1.01 2.71] | doan TRUOT ma dat: 23.4 / 40.1
+  T=40 dat that 65% | phan loai sai: moi 12.0 abrams 17.6 hieu CI [3.32 8.54] | trong nhom doan DAT, thuc te khong dat: moi 9.1 abrams 11.7 CI [0.55 4.87] | doan TRUOT ma dat: 17.3 / 27.0
+  T=50 dat that 47% | phan loai sai: moi 12.1 abrams 18.2 hieu CI [3.86 8.15] | trong nhom doan DAT, thuc te khong dat: moi 10.5 abrams 15.3 CI [1.96 7.68] | doan TRUOT ma dat: 13.4 / 20.3
+  T=60 dat that 32% | phan loai sai: moi 8.2 abrams 13.0 hieu CI [2.58 7.46] | trong nhom doan DAT, thuc te khong dat: moi 11.7 abrams 15.5 CI [-0.72  9.17] | doan TRUOT ma dat: 6.7 / 12.1
+  bien can tru de 90% cap phoi dat: moi 9.4 abrams 11.3 MPa, hieu CI [0.73 3.27]
+  bien can tru de 95% cap phoi dat: moi 13.2 abrams 16.4 MPa, hieu CI [1.42 5.04]
+== plants cap phoi 28 ngay danh gia (5 lan): 565 nguon 28
+  T=30 dat that 99% | phan loai sai: moi 2.3 abrams 2.8 hieu CI [0.   1.41] | trong nhom doan DAT, thuc te khong dat: moi 1.1 abrams 1.1 CI [0.   0.04] | doan TRUOT ma dat: 77.8 / 83.3
+  T=40 dat that 83% | phan loai sai: moi 9.2 abrams 9.7 hieu CI [-0.65  1.75] | trong nhom doan DAT, thuc te khong dat: moi 6.1 abrams 6.5 CI [-0.36  1.51] | doan TRUOT ma dat: 25.8 / 27.3
+  T=50 dat that 56% | phan loai sai: moi 2.8 abrams 5.0 hieu CI [0.33 5.32] | trong nhom doan DAT, thuc te khong dat: moi 1.6 abrams 5.0 CI [ 0.29 11.03] | doan TRUOT ma dat: 4.3 / 4.9
+  T=60 dat that 38% | phan loai sai: moi 9.0 abrams 9.6 hieu CI [-1.88  3.25] | trong nhom doan DAT, thuc te khong dat: moi 13.5 abrams 16.4 CI [-1.31  7.06] | doan TRUOT ma dat: 6.1 / 4.6
+  bien can tru de 90% cap phoi dat: moi 5.5 abrams 6.5 MPa, hieu CI [0.42 2.39]
+  bien can tru de 95% cap phoi dat: moi 8.0 abrams 9.2 MPa, hieu CI [0.22 4.  ]
+== unsw cap phoi 28 ngay danh gia (5 lan): 2835 nguon 59
+  T=30 dat that 85% | phan loai sai: moi 7.5 abrams 8.3 hieu CI [-0.6   2.49] | trong nhom doan DAT, thuc te khong dat: moi 5.1 abrams 6.0 CI [-0.63  2.53] | doan TRUOT ma dat: 22.4 / 23.8
+  T=40 dat that 64% | phan loai sai: moi 8.5 abrams 10.2 hieu CI [-0.33  4.19] | trong nhom doan DAT, thuc te khong dat: moi 5.5 abrams 7.3 CI [-0.07  4.47] | doan TRUOT ma dat: 13.5 / 15.1
+  T=50 dat that 46% | phan loai sai: moi 8.9 abrams 12.2 hieu CI [1.32 5.7 ] | trong nhom doan DAT, thuc te khong dat: moi 8.8 abrams 15.9 CI [ 3.15 11.01] | doan TRUOT ma dat: 9.0 / 8.5
+  T=60 dat that 22% | phan loai sai: moi 11.4 abrams 11.0 hieu CI [-5.12  4.37] | trong nhom doan DAT, thuc te khong dat: moi 26.9 abrams 26.4 CI [-21.56  14.21] | doan TRUOT ma dat: 6.6 / 6.1
+  bien can tru de 90% cap phoi dat: moi 7.6 abrams 9.1 MPa, hieu CI [-0.26  3.72]
+  bien can tru de 95% cap phoi dat: moi 10.4 abrams 13.8 MPa, hieu CI [0.03 6.93]

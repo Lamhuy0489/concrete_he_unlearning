@@ -1,0 +1,10 @@
+catboost==1.2.10
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+python-docx==1.2.0
+scikit-learn==1.10.0
+scipy==1.18.1
+tenseal==0.3.18
+torch==2.16.0
+xgboost==3.5.0

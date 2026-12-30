@@ -1,0 +1,50 @@
+== unsw chon [(((0.03, 0.01, 0.5, 0.01, 0.5), 10.0), 8), (((0.03, 0.01, 0.25, 0.01, 0.5), 3.0), 5), (((0.03, 0.01, 0.5, 0.01, 0.5), 3.0), 5)] | CKKS: chenh max 1.4e-04 MPa, ma hoa 6 ms/phong, cong bo 0.50 s, 1 ct
+   k=3 bia so|30%                         truoc 7.13 sau xoa 7.05 loi ich [-0.27..+0.41]
+   k=3 chep ket qua|30%                   truoc 7.02 sau xoa 7.05 loi ich [-0.39..+0.32]
+   k=3 sua mau khong dat|30%              truoc 6.86 sau xoa 7.13 loi ich [-0.52..-0.01]
+   k=3 nang deu 30%|30%                   truoc 6.85 sau xoa 6.99 loi ich [-0.33..+0.07]
+   k=3 khai bot nuoc 15%|30%              truoc 6.92 sau xoa 7.02 loi ich [-0.28..+0.08]
+   k=3 giau phu gia|30%                   truoc 6.94 sau xoa 7.04 loi ich [-0.25..+0.05]
+   k=3 bia so|10% lon nhat                truoc 6.95 sau xoa 6.87 loi ich [-0.23..+0.43]
+   k=3 chep ket qua|10% lon nhat          truoc 6.96 sau xoa 6.84 loi ich [-0.25..+0.46]
+   k=3 sua mau khong dat|10% lon nhat     truoc 6.88 sau xoa 6.87 loi ich [-0.24..+0.23]
+   k=3 nang deu 30%|10% lon nhat          truoc 6.90 sau xoa 6.88 loi ich [-0.13..+0.19]
+   k=3 khai bot nuoc 15%|10% lon nhat     truoc 6.86 sau xoa 6.91 loi ich [-0.21..+0.09]
+   k=3 giau phu gia|10% lon nhat          truoc 6.92 sau xoa 6.91 loi ich [-0.14..+0.15]
+ro 10 seed sach|-|truoc                             k=1 8.64 k=2 7.44 k=3 6.84
+ro 10 seed sach, khong nhieu|-|truoc                k=1 8.65 k=2 7.40 k=3 6.79
+ro 10 seed bia so|30%|truoc                         k=1 8.76 k=2 7.77 k=3 7.13
+ro 10 seed bia so|30%|xoa                           k=1 9.06 k=2 7.68 k=3 7.05
+ro 10 seed chep ket qua|30%|truoc                   k=1 8.74 k=2 7.65 k=3 7.02
+ro 10 seed chep ket qua|30%|xoa                     k=1 9.24 k=2 7.69 k=3 7.05
+ro 10 seed sua mau khong dat|30%|truoc              k=1 8.55 k=2 7.50 k=3 6.86
+ro 10 seed sua mau khong dat|30%|xoa                k=1 9.23 k=2 7.82 k=3 7.13
+ro 10 seed nang deu 30%|30%|truoc                   k=1 8.85 k=2 7.47 k=3 6.85
+ro 10 seed nang deu 30%|30%|xoa                     k=1 9.03 k=2 7.61 k=3 6.99
+ro 10 seed khai bot nuoc 15%|30%|truoc              k=1 8.82 k=2 7.56 k=3 6.92
+ro 10 seed khai bot nuoc 15%|30%|xoa                k=1 9.14 k=2 7.66 k=3 7.02
+ro 10 seed giau phu gia|30%|truoc                   k=1 8.79 k=2 7.56 k=3 6.94
+ro 10 seed giau phu gia|30%|xoa                     k=1 9.19 k=2 7.62 k=3 7.04
+ro 10 seed bia so|10% lon nhat|truoc                k=1 8.54 k=2 7.56 k=3 6.95
+ro 10 seed bia so|10% lon nhat|xoa                  k=1 8.54 k=2 7.46 k=3 6.87
+ro 10 seed chep ket qua|10% lon nhat|truoc          k=1 8.56 k=2 7.55 k=3 6.96
+ro 10 seed chep ket qua|10% lon nhat|xoa            k=1 8.49 k=2 7.39 k=3 6.84
+ro 10 seed sua mau khong dat|10% lon nhat|truoc     k=1 8.45 k=2 7.48 k=3 6.88
+ro 10 seed sua mau khong dat|10% lon nhat|xoa       k=1 8.61 k=2 7.46 k=3 6.87
+ro 10 seed nang deu 30%|10% lon nhat|truoc          k=1 8.78 k=2 7.53 k=3 6.90
+ro 10 seed nang deu 30%|10% lon nhat|xoa            k=1 8.51 k=2 7.45 k=3 6.88
+ro 10 seed khai bot nuoc 15%|10% lon nhat|truoc     k=1 8.67 k=2 7.48 k=3 6.86
+ro 10 seed khai bot nuoc 15%|10% lon nhat|xoa       k=1 8.64 k=2 7.47 k=3 6.91
+ro 10 seed giau phu gia|10% lon nhat|truoc          k=1 8.79 k=2 7.48 k=3 6.92
+ro 10 seed giau phu gia|10% lon nhat|xoa            k=1 8.67 k=2 7.49 k=3 6.91
+he 5 seed sach|-|truoc                             k=1 8.83 k=2 7.52 k=3 6.86
+he 5 seed bia so|30%|truoc                         k=1 8.79 k=2 7.79 k=3 7.09
+he 5 seed bia so|30%|xoa                           k=1 9.15 k=2 7.66 k=3 6.99
+he 5 seed chep ket qua|30%|truoc                   k=1 8.84 k=2 7.66 k=3 6.96
+he 5 seed chep ket qua|30%|xoa                     k=1 9.54 k=2 7.64 k=3 6.97
+CHOT sach                             vs MOI (HE) k=1 10.28 vs 8.83 [+0.58..+2.09] | k=2 8.55 vs 7.52 [+0.11..+1.92] | k=3 7.47 vs 6.86 [-0.05..+1.13]
+Abrams                                vs MOI (HE) k=1 11.48 vs 8.83 [+1.44..+4.09] | k=2 9.49 vs 7.52 [+0.90..+3.25] | k=3 8.89 vs 6.86 [+0.91..+3.27]
+XGB tune + hieu ung phong             vs MOI (HE) k=1 9.04 vs 8.83 [-0.69..+1.07] | k=2 7.88 vs 7.52 [-0.32..+1.08] | k=3 7.41 vs 6.86 [-0.13..+1.33]
+XGB tho tune + BLUP                   vs MOI (HE) k=1 9.10 vs 8.83 [-0.68..+1.23] | k=2 7.77 vs 7.52 [-0.41..+0.91] | k=3 7.05 vs 6.86 [-0.43..+0.78]
+XGB tho + hieu ung phong GP + BLUP    vs MOI (HE) k=1 8.88 vs 8.83 [-0.85..+0.93] | k=2 7.56 vs 7.52 [-0.57..+0.61] | k=3 6.90 vs 6.86 [-0.51..+0.56]
+GP gop du lieu tho (moc tran)         vs MOI (HE) k=1 8.02 vs 8.83 [-1.61..+0.08] | k=2 6.96 vs 7.52 [-1.18..+0.11] | k=3 6.38 vs 6.86 [-0.92..-0.01]

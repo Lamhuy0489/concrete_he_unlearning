@@ -1,0 +1,109 @@
+===== bcc
+moi | tat ca: n 20346 nguon 107 RMSE 7.71 MAE 5.52 R2 0.90 lech -0.13
+   28 ngay: n 7855 nguon 99 RMSE 8.34 MAE 6.09 R2 0.84 lech -0.28
+   28d do 0-20: n 393 nguon 20 RMSE 7.10 MAE 4.69 R2 -1.58 lech +3.63 || theo du doan: n 336 nguon 22 RMSE 6.13 MAE 4.08 R2 0.34 lech -0.78
+   28d do 20-30: n 895 nguon 47 RMSE 7.47 MAE 5.30 R2 -7.73 lech +3.16 || theo du doan: n 936 nguon 49 RMSE 6.73 MAE 4.78 R2 0.11 lech -1.86
+   28d do 30-40: n 1529 nguon 67 RMSE 6.85 MAE 5.07 R2 -4.57 lech +1.54 || theo du doan: n 1558 nguon 72 RMSE 7.74 MAE 5.69 R2 0.07 lech -1.39
+   28d do 40-60: n 2619 nguon 81 RMSE 8.55 MAE 6.41 R2 -1.26 lech -1.38 || theo du doan: n 2700 nguon 84 RMSE 8.62 MAE 6.48 R2 0.27 lech -0.15
+   28d do 60-80: n 1577 nguon 63 RMSE 8.67 MAE 6.55 R2 -1.29 lech -1.63 || theo du doan: n 1553 nguon 66 RMSE 8.99 MAE 6.53 R2 0.28 lech +0.25
+   28d do 80-200: n 842 nguon 30 RMSE 10.60 MAE 7.54 R2 -0.57 lech -3.09 || theo du doan: n 772 nguon 32 RMSE 9.62 MAE 7.08 R2 0.22 lech +2.61
+   28d N/CKD 0.00-0.35: n 2029 nguon 62 RMSE 10.38 MAE 7.61 R2 0.71 lech -0.21
+   28d N/CKD 0.35-0.45: n 2923 nguon 75 RMSE 8.40 MAE 6.29 R2 0.71 lech -0.35
+   28d N/CKD 0.45-0.60: n 2029 nguon 60 RMSE 7.11 MAE 5.35 R2 0.68 lech -0.33
+   28d N/CKD 0.60-2.00: n 855 nguon 27 RMSE 4.66 MAE 3.57 R2 0.77 lech -0.15
+   28d khong phu gia        n 1589 nguon 78 RMSE 7.48 MAE 5.57 R2 0.84 lech +0.87
+   28d chi slag             n 831 nguon 31 RMSE 6.79 MAE 5.13 R2 0.87 lech -1.11
+   28d chi fly_ash          n 2258 nguon 49 RMSE 8.72 MAE 6.37 R2 0.71 lech -0.90
+   28d chi silica_fume      n 540 nguon 23 RMSE 8.70 MAE 6.05 R2 0.80 lech +0.14
+   28d chi limestone        n 166 nguon 13 RMSE 7.09 MAE 5.43 R2 0.80 lech -1.14
+   28d chi calcined_clay    n 461 nguon 16 RMSE 9.07 MAE 6.98 R2 0.80 lech -0.37
+   28d >=2 loai             n 2010 nguon 42 RMSE 8.93 MAE 6.43 R2 0.82 lech -0.16
+   28d thay the >=50%       n 1342 nguon 53 RMSE 9.56 MAE 6.94 R2 0.71 lech -0.89
+   NHAM LAN T=40 (5 lan chia gop): n=7511 TP 4405 FP 440 FN 460 TN 2206 | % TP 58.6 FP 5.9 FN 6.1 TN 29.4 | sai 12.0 | FP/doan dat 9.1 FN/doan truot 17.3
+abrams | tat ca: n 20346 nguon 107 RMSE 11.86 MAE 8.76 R2 0.75 lech -0.21
+   28 ngay: n 7855 nguon 99 RMSE 11.99 MAE 8.97 R2 0.68 lech -2.50
+   28d do 0-20: n 393 nguon 20 RMSE 11.99 MAE 8.60 R2 -6.35 lech +5.38 || theo du doan: n 448 nguon 20 RMSE 11.10 MAE 8.59 R2 -0.23 lech -7.20
+   28d do 20-30: n 895 nguon 47 RMSE 10.75 MAE 7.79 R2 -17.08 lech +3.89 || theo du doan: n 1004 nguon 41 RMSE 11.20 MAE 8.21 R2 -0.14 lech -5.16
+   28d do 30-40: n 1529 nguon 67 RMSE 9.35 MAE 7.08 R2 -9.36 lech +0.80 || theo du doan: n 1595 nguon 68 RMSE 11.44 MAE 8.24 R2 -0.05 lech -3.23
+   28d do 40-60: n 2619 nguon 81 RMSE 11.23 MAE 8.67 R2 -2.90 lech -2.66 || theo du doan: n 2757 nguon 73 RMSE 11.82 MAE 9.06 R2 0.15 lech -1.64
+   28d do 60-80: n 1577 nguon 63 RMSE 12.85 MAE 9.76 R2 -4.04 lech -5.89 || theo du doan: n 1652 nguon 56 RMSE 13.32 MAE 10.08 R2 0.14 lech -1.23
+   28d do 80-200: n 842 nguon 30 RMSE 17.03 MAE 13.30 R2 -3.06 lech -12.12 || theo du doan: n 399 nguon 23 RMSE 12.28 MAE 9.02 R2 0.26 lech +1.18
+   28d N/CKD 0.00-0.35: n 2029 nguon 62 RMSE 15.12 MAE 11.15 R2 0.39 lech -3.39
+   28d N/CKD 0.35-0.45: n 2923 nguon 75 RMSE 11.69 MAE 9.00 R2 0.43 lech -1.98
+   28d N/CKD 0.45-0.60: n 2029 nguon 60 RMSE 10.35 MAE 8.05 R2 0.33 lech -2.36
+   28d N/CKD 0.60-2.00: n 855 nguon 27 RMSE 7.47 MAE 6.02 R2 0.40 lech -2.50
+   28d khong phu gia        n 1589 nguon 78 RMSE 10.37 MAE 7.79 R2 0.69 lech -4.20
+   28d chi slag             n 831 nguon 31 RMSE 9.65 MAE 7.42 R2 0.74 lech -3.59
+   28d chi fly_ash          n 2258 nguon 49 RMSE 12.49 MAE 9.38 R2 0.41 lech -0.44
+   28d chi silica_fume      n 540 nguon 23 RMSE 13.98 MAE 10.73 R2 0.48 lech -8.74
+   28d chi limestone        n 166 nguon 13 RMSE 12.73 MAE 10.16 R2 0.36 lech +4.59
+   28d chi calcined_clay    n 461 nguon 16 RMSE 11.37 MAE 8.90 R2 0.68 lech -4.59
+   28d >=2 loai             n 2010 nguon 42 RMSE 12.93 MAE 9.54 R2 0.62 lech -1.45
+   28d thay the >=50%       n 1342 nguon 53 RMSE 13.96 MAE 10.84 R2 0.39 lech +3.78
+   NHAM LAN T=40 (5 lan chia gop): n=7511 TP 4086 FP 541 FN 779 TN 2105 | % TP 54.4 FP 7.2 FN 10.4 TN 28.0 | sai 17.6 | FP/doan dat 11.7 FN/doan truot 27.0
+===== plants
+moi | tat ca: n 1389 nguon 28 RMSE 5.67 MAE 4.15 R2 0.89 lech -0.62
+   28 ngay: n 704 nguon 28 RMSE 5.85 MAE 4.31 R2 0.89 lech -0.79
+   28d do 20-30: n 12 nguon 2 RMSE 3.22 MAE 2.58 R2 -115.45 lech +2.32 || theo du doan: n 12 nguon 2 RMSE 7.06 MAE 5.24 R2 -1.89 lech -5.01
+   28d do 30-40: n 130 nguon 10 RMSE 4.32 MAE 3.34 R2 -2.99 lech +1.25 || theo du doan: n 104 nguon 11 RMSE 4.99 MAE 3.34 R2 0.02 lech -1.46
+   28d do 40-60: n 288 nguon 25 RMSE 5.26 MAE 3.65 R2 0.22 lech +0.43 || theo du doan: n 306 nguon 24 RMSE 4.53 MAE 3.38 R2 0.68 lech +0.11
+   28d do 60-80: n 174 nguon 12 RMSE 5.92 MAE 4.60 R2 -0.08 lech -1.66 || theo du doan: n 233 nguon 12 RMSE 6.96 MAE 5.45 R2 0.49 lech -0.86
+   28d do 80-200: n 100 nguon 3 RMSE 8.64 MAE 7.19 R2 -0.71 lech -5.79 || theo du doan: n 49 nguon 3 RMSE 8.24 MAE 6.57 R2 -0.54 lech -3.57
+   28d N/CKD 0.00-0.35: n 91 nguon 1 RMSE 7.07 MAE 5.84 R2 -1.36 lech -4.20
+   28d N/CKD 0.35-0.45: n 235 nguon 20 RMSE 7.16 MAE 5.68 R2 0.80 lech -0.99
+   28d N/CKD 0.45-0.60: n 339 nguon 23 RMSE 4.54 MAE 3.13 R2 0.78 lech +0.15
+   28d N/CKD 0.60-2.00: n 39 nguon 5 RMSE 3.52 MAE 2.80 R2 0.90 lech +0.30
+   28d khong phu gia        n 629 nguon 28 RMSE 5.39 MAE 3.93 R2 0.90 lech -0.34
+   28d chi other_scm        n 75 nguon 5 RMSE 8.82 MAE 7.52 R2 0.52 lech -4.52
+   NHAM LAN T=40 (5 lan chia gop): n=565 TP 447 FP 29 FN 23 TN 66 | % TP 79.1 FP 5.1 FN 4.1 TN 11.7 | sai 9.2 | FP/doan dat 6.1 FN/doan truot 25.8
+abrams | tat ca: n 1389 nguon 28 RMSE 5.47 MAE 3.93 R2 0.90 lech -0.13
+   28 ngay: n 704 nguon 28 RMSE 5.42 MAE 4.08 R2 0.90 lech +0.71
+   28d do 20-30: n 12 nguon 2 RMSE 2.75 MAE 2.12 R2 -84.13 lech +1.64 || theo du doan: n 16 nguon 3 RMSE 6.34 MAE 4.81 R2 -1.78 lech -4.79
+   28d do 30-40: n 130 nguon 10 RMSE 4.57 MAE 3.57 R2 -3.48 lech +1.16 || theo du doan: n 100 nguon 10 RMSE 4.60 MAE 3.26 R2 0.18 lech -1.62
+   28d do 40-60: n 288 nguon 25 RMSE 5.49 MAE 3.93 R2 0.15 lech +1.58 || theo du doan: n 283 nguon 24 RMSE 4.52 MAE 3.44 R2 0.65 lech +1.01
+   28d do 60-80: n 174 nguon 12 RMSE 5.74 MAE 4.49 R2 -0.02 lech +0.13 || theo du doan: n 226 nguon 12 RMSE 6.34 MAE 4.95 R2 0.51 lech +1.62
+   28d do 80-200: n 100 nguon 3 RMSE 5.92 MAE 4.74 R2 0.20 lech -1.45 || theo du doan: n 79 nguon 3 RMSE 6.26 MAE 4.84 R2 0.42 lech +1.14
+   28d N/CKD 0.00-0.35: n 91 nguon 1 RMSE 4.87 MAE 4.06 R2 -0.12 lech -0.85
+   28d N/CKD 0.35-0.45: n 235 nguon 20 RMSE 6.46 MAE 5.04 R2 0.84 lech +0.92
+   28d N/CKD 0.45-0.60: n 339 nguon 23 RMSE 4.82 MAE 3.50 R2 0.76 lech +1.01
+   28d N/CKD 0.60-2.00: n 39 nguon 5 RMSE 4.67 MAE 3.47 R2 0.82 lech +0.61
+   28d khong phu gia        n 629 nguon 28 RMSE 5.13 MAE 3.84 R2 0.91 lech +0.96
+   28d chi other_scm        n 75 nguon 5 RMSE 7.46 MAE 6.12 R2 0.65 lech -1.37
+   NHAM LAN T=40 (5 lan chia gop): n=565 TP 446 FP 31 FN 24 TN 64 | % TP 78.9 FP 5.5 FN 4.2 TN 11.3 | sai 9.7 | FP/doan dat 6.5 FN/doan truot 27.3
+===== unsw
+moi | tat ca: n 2874 nguon 59 RMSE 6.86 MAE 4.89 R2 0.82 lech -0.06
+   28 ngay: n 2874 nguon 59 RMSE 6.86 MAE 4.89 R2 0.82 lech -0.06
+   28d do 0-20: n 120 nguon 8 RMSE 9.98 MAE 7.89 R2 -5.36 lech +6.90 || theo du doan: n 69 nguon 8 RMSE 9.43 MAE 6.29 R2 -0.11 lech -2.75
+   28d do 20-30: n 317 nguon 23 RMSE 4.76 MAE 3.48 R2 -3.15 lech +1.68 || theo du doan: n 322 nguon 22 RMSE 7.24 MAE 4.89 R2 -0.01 lech -1.08
+   28d do 30-40: n 593 nguon 38 RMSE 5.53 MAE 3.79 R2 -3.00 lech +0.44 || theo du doan: n 680 nguon 41 RMSE 6.08 MAE 4.09 R2 0.21 lech +0.18
+   28d do 40-60: n 1191 nguon 43 RMSE 6.16 MAE 4.75 R2 -0.15 lech +0.60 || theo du doan: n 1112 nguon 44 RMSE 6.77 MAE 4.80 R2 0.39 lech -0.33
+   28d do 60-80: n 589 nguon 20 RMSE 8.57 MAE 5.90 R2 -1.53 lech -3.33 || theo du doan: n 650 nguon 20 RMSE 6.87 MAE 5.45 R2 0.30 lech +0.84
+   28d do 80-200: n 64 nguon 7 RMSE 12.27 MAE 9.74 R2 -2.69 lech -8.42 || theo du doan: n 41 nguon 6 RMSE 11.51 MAE 9.26 R2 -0.07 lech +1.59
+   28d N/CKD 0.00-0.35: n 1039 nguon 26 RMSE 6.79 MAE 5.08 R2 0.72 lech -0.91
+   28d N/CKD 0.35-0.45: n 1399 nguon 34 RMSE 6.88 MAE 4.80 R2 0.73 lech +0.17
+   28d N/CKD 0.45-0.60: n 381 nguon 13 RMSE 6.71 MAE 4.68 R2 0.51 lech +1.69
+   28d N/CKD 0.60-2.00: n 55 nguon 5 RMSE 8.48 MAE 5.15 R2 -0.77 lech -1.81
+   28d chi slag             n 285 nguon 23 RMSE 7.91 MAE 5.20 R2 0.81 lech -1.51
+   28d chi fly_ash          n 820 nguon 41 RMSE 8.26 MAE 5.82 R2 0.66 lech +0.50
+   28d chi silica_fume      n 354 nguon 22 RMSE 6.02 MAE 4.61 R2 0.86 lech -1.53
+   28d >=2 loai             n 1415 nguon 35 RMSE 5.86 MAE 4.36 R2 0.82 lech +0.28
+   28d thay the >=50%       n 763 nguon 31 RMSE 8.07 MAE 5.72 R2 0.76 lech -1.73
+   NHAM LAN T=40 (5 lan chia gop): n=2835 TP 1681 FP 97 FN 143 TN 914 | % TP 59.3 FP 3.4 FN 5.0 TN 32.2 | sai 8.5 | FP/doan dat 5.5 FN/doan truot 13.5
+abrams | tat ca: n 2874 nguon 59 RMSE 8.89 MAE 6.14 R2 0.70 lech -0.02
+   28 ngay: n 2874 nguon 59 RMSE 8.89 MAE 6.14 R2 0.70 lech -0.02
+   28d do 0-20: n 120 nguon 8 RMSE 12.44 MAE 9.93 R2 -8.88 lech +9.16 || theo du doan: n 114 nguon 7 RMSE 13.11 MAE 10.63 R2 -0.61 lech -8.03
+   28d do 20-30: n 317 nguon 23 RMSE 6.75 MAE 4.90 R2 -7.34 lech +1.63 || theo du doan: n 252 nguon 16 RMSE 8.39 MAE 5.75 R2 0.01 lech -0.91
+   28d do 30-40: n 593 nguon 38 RMSE 9.60 MAE 5.97 R2 -11.07 lech +1.32 || theo du doan: n 685 nguon 28 RMSE 6.85 MAE 4.71 R2 0.18 lech -0.10
+   28d do 40-60: n 1191 nguon 43 RMSE 7.85 MAE 5.74 R2 -0.88 lech +0.21 || theo du doan: n 1113 nguon 35 RMSE 7.97 MAE 5.81 R2 0.25 lech -0.41
+   28d do 60-80: n 589 nguon 20 RMSE 9.12 MAE 6.29 R2 -1.87 lech -3.25 || theo du doan: n 653 nguon 17 RMSE 10.00 MAE 6.84 R2 0.10 lech +1.31
+   28d do 80-200: n 64 nguon 7 RMSE 16.26 MAE 13.03 R2 -5.48 lech -12.33 || theo du doan: n 57 nguon 5 RMSE 19.45 MAE 14.55 R2 -0.86 lech +13.38
+   28d N/CKD 0.00-0.35: n 1039 nguon 26 RMSE 9.49 MAE 6.87 R2 0.46 lech -0.09
+   28d N/CKD 0.35-0.45: n 1399 nguon 34 RMSE 8.99 MAE 5.96 R2 0.55 lech -0.29
+   28d N/CKD 0.45-0.60: n 381 nguon 13 RMSE 6.40 MAE 4.78 R2 0.55 lech +1.24
+   28d N/CKD 0.60-2.00: n 55 nguon 5 RMSE 9.29 MAE 6.53 R2 -1.13 lech -0.36
+   28d chi slag             n 285 nguon 23 RMSE 9.59 MAE 6.70 R2 0.72 lech -1.26
+   28d chi fly_ash          n 820 nguon 41 RMSE 11.11 MAE 8.04 R2 0.39 lech +3.59
+   28d chi silica_fume      n 354 nguon 22 RMSE 8.49 MAE 5.78 R2 0.72 lech -3.76
+   28d >=2 loai             n 1415 nguon 35 RMSE 7.23 MAE 5.02 R2 0.72 lech -0.93
+   28d thay the >=50%       n 763 nguon 31 RMSE 12.28 MAE 8.89 R2 0.43 lech +1.82
+   NHAM LAN T=40 (5 lan chia gop): n=2835 TP 1667 FP 131 FN 157 TN 880 | % TP 58.8 FP 4.6 FN 5.5 TN 31.0 | sai 10.2 | FP/doan dat 7.3 FN/doan truot 15.1

@@ -1,0 +1,9 @@
+QUYMO plants 50 phong | cong 0.01 s | cong bo 0.18 s | go 25 phong 0.00 s | chenh max 2.2e-05 -> sau go 1.9e-05 MPa
+QUYMO plants 200 phong | cong 0.03 s | cong bo 0.18 s | go 100 phong 0.01 s | chenh max 5.3e-06 -> sau go 1.3e-05 MPa
+QUYMO plants 1000 phong | cong 0.17 s | cong bo 0.18 s | go 500 phong 0.06 s | chenh max 1.8e-05 -> sau go 6.5e-06 MPa
+QUYMO unsw 50 phong | cong 0.01 s | cong bo 0.28 s | go 25 phong 0.00 s | chenh max 1.9e-06 -> sau go 1.1e-06 MPa
+QUYMO unsw 200 phong | cong 0.03 s | cong bo 0.40 s | go 100 phong 0.01 s | chenh max 8.2e-07 -> sau go 4.6e-07 MPa
+QUYMO unsw 1000 phong | cong 0.16 s | cong bo 0.28 s | go 500 phong 0.06 s | chenh max 1.8e-06 -> sau go 1.6e-06 MPa
+QUYMO bcc 50 phong | cong 0.04 s | cong bo 0.64 s | go 25 phong 0.01 s | chenh max 2.3e-05 -> sau go 2.9e-05 MPa
+QUYMO bcc 200 phong | cong 0.14 s | cong bo 0.64 s | go 100 phong 0.04 s | chenh max 3.9e-06 -> sau go 3.6e-05 MPa
+QUYMO bcc 1000 phong | cong 0.78 s | cong bo 0.66 s | go 500 phong 0.21 s | chenh max 2.1e-06 -> sau go 3.5e-06 MPa
